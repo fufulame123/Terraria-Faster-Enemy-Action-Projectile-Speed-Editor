@@ -1,0 +1,3 @@
+An addon mod for Plantare's Faster Enemy Action mod. allows you to edit the speed of individual projectiles via the config. overrides the global projectile speed field. changing the AI and Movement speed fields don't do anything.
+
+This is my first mod and is hastily coded, so it may be buggy. Feel free to take my code and make the mod better from my GitHub page, just credit me: https://github.com/fufulame123/Terraria-Faster-Enemy-Action-Projectile-Speed-Editor

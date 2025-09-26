@@ -1,0 +1,4 @@
+displayName = Faster Enemy Action Projectile Speed Editor
+author = qy qy
+version = 0.1.0
+modReferences = FasterEnermies
